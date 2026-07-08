@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórmula 1 - Temporada 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">F1 2026</div>
+        
+        <nav>
+            <ul>
+                <li><a href="#visao-geral">Visão Geral</a></li>
+                <li><a href="#regulamento">Novo Regulamento</a></li>
+                <li><a href="#pilotos">Classificação de Pilotos</a></li>
+                <li><a href="#equipes">Classificação de Equipes</a></li>
+            </ul>
+        </nav>
+        
+        <button class="theme-toggle" id="themeBtn">Alternar Tema</button>
+    </header>
+
+    <main>
+        
+        <section id="visao-geral">
+            <h2>Visão Geral da Temporada</h2>
+            <p>A temporada de 2026 da Fórmula 1 marca o início de uma das eras mais revolucionárias e aguardadas da história do automobilismo mundial. Com a introdução de um regulamento técnico totalmente reformulado, o campeonato redefine os padrões de engenharia, sustentabilidade e competitividade nas pistas.</p>
+            <p>Além das inovações mecânicas, o grid ganha contornos históricos com a estreia oficial da Audi como equipe de fábrica e a expansão de novas montadoras de peso como a Cadillac, acirrando o confronto tecnológico e estratégico entre construtores tradicionais e novos gigantes. Com jovens talentos ascendendo rapidamente das categorias de base e dividindo o asfalto com múltiplos campeões consolidados, a temporada de 2026 consagra-se como um marco imprevisível e eletrizante para os fãs da velocidade.</p>
+        </section>
+
+        <section id="regulamento">
+            <h2>O Novo Regulamento Técnico</h2>
+            <p>Para o campeonato de 2026, a FIA implementou diretrizes drásticas focadas em eficiência energética e maior equilíbrio competitivo no grid. Abaixo, explicamos os pilares fundamentais dessa mudança de forma simplificada:</p>
+            <ul class="reg-list">
+                <li><strong>Unidades de Potência Elétricas:</strong> A dependência de energia elétrica foi triplicada, dividindo a potência do carro igualmente (50% combustão interna / 50% elétrica). O complexo sistema MGU-H foi totalmente removido para baratear custos operacionais.</li>
+                <li><strong>Combustível 100% Sustentável:</strong> A categoria passa a adotar exclusivamente combustíveis ecológicos avançados (sintéticos ou derivados de biomassa sustentável), reduzindo a pegada de carbono a zero.</li>
+                <li><strong>Aerodinâmica Ativa:</strong> Introdução de asas dianteiras e traseiras móveis controladas de forma eletrônica. O piloto conta com o "Modo X" (baixo arrasto para velocidade máxima em retas) e o "Modo Z" (alta pressão aerodinâmica para estabilidade em curvas), reduzindo o impacto do fluxo turbulento e facilitando disputas diretas sem depender do DRS tradicional.</li>
+                <li><strong>Chassis "Ágil":</strong> Os carros tornaram-se mais compactos e leves, com redução na distância entre-eixos (wheelbase) e na largura geral do carro, otimizando a pilotagem em circuitos travados.</li>
+            </ul>
+        </section>
+
+        <section id="pilotos">
+            <h2>Classificação de Pilotos</h2>
+            <p>Confira o desempenho atual dos pilotos de acordo com os dados oficiais coletados na temporada atual. Use o campo de filtragem abaixo para buscar dados específicos:</p>
+            
+            <div class="search-container">
+                <input type="text" id="searchDriver" class="search-bar" placeholder="Buscar piloto ou equipe...">
+            </div>
+
+            <div class="table-responsive">
+                <table id="driversTable">
+                    <thead>
+                        <tr>
+                            <th class="pos">Pos</th>
+                            <th>Piloto</th>
+                            <th>Equipe</th>
+                            <th>Pontos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos">1</td><td>Kimi Antonelli</td><td>Mercedes</td><td>179</td></tr>
+                        <tr><td class="pos">2</td><td>George Russell</td><td>Mercedes</td><td>154</td></tr>
+                        <tr><td class="pos">3</td><td>Lewis Hamilton</td><td>Ferrari</td><td>147</td></tr>
+                        <tr><td class="pos">4</td><td>Charles Leclerc</td><td>Ferrari</td><td>108</td></tr>
+                        <tr><td class="pos">5</td><td>Lando Norris</td><td>McLaren</td><td>97</td></tr>
+                        <tr><td class="pos">6</td><td>Oscar Piastri</td><td>McLaren</td><td>82</td></tr>
+                        <tr><td class="pos">7</td><td>Max Verstappen</td><td>Red Bull Racing</td><td>76</td></tr>
+                        <tr><td class="pos">8</td><td>Isack Hadjar</td><td>Red Bull Racing</td><td>52</td></tr>
+                        <tr><td class="pos">9</td><td>Pierre Gasly</td><td>Alpine</td><td>42</td></tr>
+                        <tr><td class="pos">10</td><td>Liam Lawson</td><td>Racing Bulls</td><td>39</td></tr>
+                        <tr><td class="pos">11</td><td>Arvid Lindblad</td><td>Racing Bulls</td><td>20</td></tr>
+                        <tr><td class="pos">12</td><td>Oliver Bearman</td><td>Haas F1 Team</td><td>18</td></tr>
+                        <tr><td class="pos">13</td><td>Franco Colapinto</td><td>Alpine</td><td>18</td></tr>
+                        <tr><td class="pos">14</td><td>Gabriel Bortoleto</td><td>Audi</td><td>6</td></tr>
+                        <tr><td class="pos">15</td><td>Carlos Sainz</td><td>Williams</td><td>6</td></tr>
+                        <tr><td class="pos">16</td><td>Alexander Albon</td><td>Williams</td><td>5</td></tr>
+                        <tr><td class="pos">17</td><td>Esteban Ocon</td><td>Haas F1 Team</td><td>3</td></tr>
+                        <tr><td class="pos">18</td><td>Fernando Alonso</td><td>Aston Martin</td><td>1</td></tr>
+                        <tr><td class="pos">19</td><td>Nico Hulkenberg</td><td>Audi</td><td>0</td></tr>
+                        <tr><td class="pos">20</td><td>Valtteri Bottas</td><td>Cadillac</td><td>0</td></tr>
+                        <tr><td class="pos">21</td><td>Sergio Perez</td><td>Cadillac</td><td>0</td></tr>
+                        <tr><td class="pos">22</td><td>Lance Stroll</td><td>Aston Martin</td><td>0</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="equipes">
+            <h2>Classificação de Equipes</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="pos">Pos</th>
+                            <th>Equipe</th>
+                            <th>Pontos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="pos">1</td><td>Mercedes</td><td>333</td></tr>
+                        <tr><td class="pos">2</td><td>Ferrari</td><td>255</td></tr>
+                        <tr><td class="pos">3</td><td>McLaren</td><td>179</td></tr>
+                        <tr><td class="pos">4</td><td>Red Bull Racing</td><td>128</td></tr>
+                        <tr><td class="pos">5</td><td>Alpine</td><td>60</td></tr>
+                        <tr><td class="pos">6</td><td>Racing Bulls</td><td>59</td></tr>
+                        <tr><td class="pos">7</td><td>Haas F1 Team</td><td>21</td></tr>
+                        <tr><td class="pos">8</td><td>Williams</td><td>11</td></tr>
+                        <tr><td class="pos">9</td><td>Audi</td><td>6</td></tr>
+                        <tr><td class="pos">10</td><td>Aston Martin</td><td>1</td></tr>
+                        <tr><td class="pos">11</td><td>Cadillac</td><td>0</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Atividade Prática de Fundamentos da Programação Web. Desenvolvido para fins estudantis.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+/* ==========================================================================
+   1. VARIÁVEIS DE COR E ESTILOS GERAIS (CSS3 VANILLA - SEM FRAMEWORKS)
+   ========================================================================== */
+:root {
+    --bg-color: #0b0c10;
+    --container-bg: #1f2833;
+    --text-color: #c5c6c7;
+    --title-color: #ffffff;
+    --accent-color: #e10600; /* Vermelho F1 corporativo */
+    --accent-hover: #b80500;
+    --border-color: #45f3ff;
+    --table-header-bg: #0b0c10;
+    --transition-speed: 0.3s;
+}
+
+/* Seletores dinâmicos para troca de Tema Claro gerenciado por JS */
+[data-theme="light"] {
+    --bg-color: #f4f6f9;
+    --container-bg: #ffffff;
+    --text-color: #333333;
+    --title-color: #111111;
+    --accent-color: #e10600;
+    --accent-hover: #b80500;
+    --border-color: #cccccc;
+    --table-header-bg: #e10600;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. DESIGN DO MENU FIXO DE NAVEGAÇÃO
+   ========================================================================== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--container-bg);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    transition: background-color var(--transition-speed);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--title-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all var(--transition-speed);
+}
+
+nav ul li a:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+/* Botão do Alternador de Tema */
+.theme-toggle {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background var(--transition-speed);
+}
+
+.theme-toggle:hover {
+    background-color: var(--accent-hover);
+}
+
+/* ==========================================================================
+   3. BLOCOS DE CONTEÚDO E GRID GERAL
+   ========================================================================== */
+main {
+    margin-top: 80px; /* Margem de segurança para o menu fixo superior */
+    padding: 20px 5%;
+}
+
+section {
+    padding: 60px 30px;
+    margin-bottom: 30px;
+    background-color: var(--container-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color var(--transition-speed);
+}
+
+h2 {
+    color: var(--title-color);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.reg-list {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+.reg-list li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.reg-list strong {
+    color: var(--title-color);
+}
+
+/* Seção Interativa: Campo de Busca */
+.search-container {
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-color);
+    color: var(--title-color);
+    font-size: 16px;
+}
+
+/* ==========================================================================
+   4. DESIGN DE TABELAS REUTILIZÁVEIS
+   ========================================================================== */
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--container-bg);
+}
+
+th {
+    background-color: var(--table-header-bg);
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+tr:hover {
+    background-color: rgba(225, 6, 0, 0.1);
+}
+
+.pos {
+    font-weight: bold;
+    color: var(--title-color);
+    width: 60px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--container-bg);
+    color: var(--text-color);
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   5. REGRAS DE MEDIA QUERIES (RESPONSIVIDADE)
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    main {
+        margin-top: 140px;
+    }
+    section {
+        padding: 30px 15px;
+    }
+}
